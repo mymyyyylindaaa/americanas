@@ -1,0 +1,21 @@
+p {
+    text-align: justify;
+    text-indent: 30px;
+}
+
+img {
+    width: 200px;
+    display: block;
+    margin: auto;
+}
+
+#corpo {
+    width: 70%;
+    background-color: #eeeeee;
+    margin: auto;
+    padding: 30px;
+}
+
+body {
+    background-color: #9e2c2c;
+}
